@@ -1,0 +1,25 @@
+# Maintainer: comus3 <120224883+comus3@users.noreply.github.com>
+pkgname=hyprtools
+pkgver=0.1.0
+pkgrel=1
+pkgdesc="Small Hyprland helpers: event stream for scripts, workspace buttons for waybar, the bar over fullscreen windows"
+arch=('x86_64')
+url="https://github.com/comus3/hyprtools"
+license=('GPL-3.0-or-later')
+depends=('jansson')
+makedepends=('git')
+optdepends=('hyprland: the compositor these talk to' 'waybar: for ws-listener and bar-peek' 'jq: for examples/ws-item.sh')
+source=("git+https://github.com/comus3/hyprtools.git#tag=v$pkgver")
+sha256sums=('SKIP')
+
+build() {
+  make -C "$pkgname" BUILD="$srcdir/build"
+}
+
+check() {
+  make -C "$pkgname" BUILD="$srcdir/build" check
+}
+
+package() {
+  make -C "$pkgname" BUILD="$srcdir/build" PREFIX=/usr DESTDIR="$pkgdir" install
+}
