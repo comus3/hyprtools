@@ -1,0 +1,16 @@
+pkgbase = hyprtools
+	pkgdesc = Small Hyprland helpers: event stream for scripts, workspace buttons for waybar, the bar over fullscreen windows
+	pkgver = 0.1.0
+	pkgrel = 1
+	url = https://github.com/comus3/hyprtools
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = git
+	depends = jansson
+	optdepends = hyprland: the compositor these talk to
+	optdepends = waybar: for ws-listener and bar-peek
+	optdepends = jq: for examples/ws-item.sh
+	source = git+https://github.com/comus3/hyprtools.git#tag=v0.1.0
+	sha256sums = SKIP
+
+pkgname = hyprtools
