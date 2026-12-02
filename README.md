@@ -34,3 +34,4 @@ runs, the binaries are hardened.
 
 GPL-3.0-or-later (see `LICENSE`).
 
+Personal tooling published as it is: patches welcome, no support promise.
