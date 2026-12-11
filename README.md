@@ -36,4 +36,3 @@ Copyright (C) 2026 Côme Plantin-Carrenard
 
 GPL-3.0-or-later (see `LICENSE`).
 
-Personal tooling published as it is: patches welcome, no support promise.
